@@ -5,5 +5,3 @@
  * Events
  * Appearance
 
-
-# Common Questions
