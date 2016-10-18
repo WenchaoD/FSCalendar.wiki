@@ -1,7 +1,7 @@
 # [中文](https://github.com/WenchaoD/FSCalendar/wiki/中文)
 
 # Instructions
- * Hello World
- * Events
+ * Basic Setup
+ * Reading Events
  * Appearance
 
