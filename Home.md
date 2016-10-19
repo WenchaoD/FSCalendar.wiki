@@ -2,7 +2,7 @@
 
 ## Basic Usage
  * Setup
-    * Pure code setup
-    * Interface builder setup
+    * Setup with pure code
+    * Setup with Interface Builder 
 
 
