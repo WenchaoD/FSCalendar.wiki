@@ -69,7 +69,7 @@
 
 <div style="margin-top:25px;">
 
-<a target="_blank" href="https://youtu.be/q0hpPIDI-Zo">
+<a href="https://youtu.be/q0hpPIDI-Zo" target="_new">
 <img width="480" alt="1" src="https://cloud.githubusercontent.com/assets/5186464/21747387/13b74cbc-d5a0-11e6-9f44-1a0f41f7d0fd.png" style="display:inherit;" />
 
 
