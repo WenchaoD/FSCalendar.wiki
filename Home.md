@@ -7,17 +7,17 @@
 
 </div>
 
----
+===
 
 <div id="row2" style="margin-top:25px;margin-bottom:15px;display:block;">
 
 <img src="https://cloud.githubusercontent.com/assets/5186464/21747393/42a753fa-d5a0-11e6-9cb2-de7cc642e69e.png" width="300"/>
-
-<img src="https://cloud.githubusercontent.com/assets/5186464/21747189/3110c5fa-d59a-11e6-80fe-b0c464882425.png" style="margin-left:30px;" width="300"/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cloud.githubusercontent.com/assets/5186464/21747189/3110c5fa-d59a-11e6-80fe-b0c464882425.png" width="300"/>
 
 </div>
 
----
+===
 
 <div id="row3" style="margin-top:25px;margin-bottom:15px;display:block;">
 
@@ -25,28 +25,28 @@
 
 </div>
 
----
+===
 
 <div id="row4" style="margin-top:25px;margin-bottom:15px;display:block;">
 
 
 <img src="https://cloud.githubusercontent.com/assets/5186464/21747190/3111a4ca-d59a-11e6-99d0-d10cefb17b0b.png" width="300"/>
-
-<img src="https://cloud.githubusercontent.com/assets/5186464/21747191/3111aff6-d59a-11e6-8d66-501dddeed39b.png" style="margin-left:30px;display:inline-block;" width="300"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cloud.githubusercontent.com/assets/5186464/21747191/3111aff6-d59a-11e6-8d66-501dddeed39b.png" style="display:inline-block;" width="300"/>
 
 </div>
 
----
+===
 
 <div id="row4" style="margin-top:25px;margin-bottom:15px;display:block;">
 
 <img src="https://cloud.githubusercontent.com/assets/5186464/21747198/31554f36-d59a-11e6-8733-4d24d3fc25f7.png" width="300"/>
-
-<img src="https://cloud.githubusercontent.com/assets/5186464/21747195/315458c4-d59a-11e6-9764-2766146a1a0d.png" style="margin-left:30px;" width="300"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cloud.githubusercontent.com/assets/5186464/21747195/315458c4-d59a-11e6-9764-2766146a1a0d.png"  width="300"/>
 
 </div>
 
----
+===
 
 <div id="row5" style="margin-top:25px;margin-bottom:15px;display:block;">
 
@@ -54,7 +54,7 @@
 
 </div>
 
----
+===
 
 <div id="row6" style="margin-top:25px;margin-bottom:30px;display:block">
 
@@ -70,8 +70,7 @@
 <div style="margin-top:25px;">
 
 <a href="https://youtu.be/q0hpPIDI-Zo">
-<img width="480" alt="1" src="https://cloud.githubusercontent.com/assets/5186464/21747387/13b74cbc-d5a0-11e6-9f44-1a0f41f7d0fd.png
-" style="display:inherit;" />
+<img width="480" alt="1" src="https://cloud.githubusercontent.com/assets/5186464/21747387/13b74cbc-d5a0-11e6-9f44-1a0f41f7d0fd.png" style="display:inherit;" />
 
 
 </a>
