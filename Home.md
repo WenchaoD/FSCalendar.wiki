@@ -4,7 +4,7 @@
 
 
 <div id="row1" style="margin-top:20px;display:block;margin-bottom:15px">
-<img src="https://cloud.githubusercontent.com/assets/5186464/21740486/6fc42958-d4f6-11e6-9ef5-36e46f08575c.png" style="box-shadow:0 0 8px #000000;"/>
+<img src="https://cloud.githubusercontent.com/assets/5186464/21740486/6fc42958-d4f6-11e6-9ef5-36e46f08575c.png" style="box-shadow:0 0 8px #000000;-webkit-box-shadow:0 0 8px #000000;"/>
 
 </div>
 
