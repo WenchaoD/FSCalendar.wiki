@@ -66,19 +66,11 @@
 
 # Demo
 
-
-<div style="margin-top:25px;">
-
 <a href="https://youtu.be/q0hpPIDI-Zo" target="_blank">
-
 <img width="480" src="https://cloud.githubusercontent.com/assets/5186464/21747387/13b74cbc-d5a0-11e6-9f44-1a0f41f7d0fd.png" />
-
-
 </a>
 
 
-
-</div>
 
 > Made by [workboxsoftware.com](www.workboxsoftware.com)
 
