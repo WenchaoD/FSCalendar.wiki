@@ -1,1 +1,1 @@
-***Proud of your beautiful artwork? 💪 Send a demo (image/video) to [fscalendargallery@gmail.com](mailto:fscalendargallery@gmail.com)*** (along with your website or itune address) ***and present to the others.*** 👍
+***Proud of your beautiful artwork? 💪 Send a demo (image/video) to [fscalendargallery@gmail.com](mailto:fscalendargallery@gmail.com) or [***@WenchaoD***](https://twitter.com/WenchaoD) in twitter*** (along with your website or itune address) ***and present to the others.*** 👍
