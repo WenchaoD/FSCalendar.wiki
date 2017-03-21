@@ -15,7 +15,7 @@ Which is ***a place to show elegant work*** of FSCalendar users.　😎 <br/>
 
 </div>
 
-===
+---
 
 <div style="margin-top:25px;margin-bottom:15px;display:block;">
 
@@ -27,7 +27,7 @@ Which is ***a place to show elegant work*** of FSCalendar users.　😎 <br/>
 
 > Made by [***Seanwong933***](https://github.com/Seanwong933)
 
-===
+---
 
 
 <div style="margin-top:30px;margin-bottom:15px;display:block;">
@@ -38,7 +38,7 @@ Which is ***a place to show elegant work*** of FSCalendar users.　😎 <br/>
 
 </div>
 
-===
+---
 
 <div style="margin-top:25px;margin-bottom:15px;display:block;">
 
@@ -46,7 +46,7 @@ Which is ***a place to show elegant work*** of FSCalendar users.　😎 <br/>
 
 </div>
 
-===
+---
 
 
 <div style="margin-top:25px;margin-bottom:15px;display:block;">
@@ -55,7 +55,7 @@ Which is ***a place to show elegant work*** of FSCalendar users.　😎 <br/>
 
 </div>
 
-===
+---
 
 <div style="margin-top:25px;margin-bottom:15px;display:block;">
 
@@ -66,7 +66,7 @@ Which is ***a place to show elegant work*** of FSCalendar users.　😎 <br/>
 
 </div>
 
-===
+---
 
 <div style="margin-top:25px;margin-bottom:15px;display:block;">
 
@@ -76,7 +76,7 @@ Which is ***a place to show elegant work*** of FSCalendar users.　😎 <br/>
 
 </div>
 
-===
+---
 
 <div style="margin-top:25px;margin-bottom:15px;display:block;">
 
@@ -84,11 +84,19 @@ Which is ***a place to show elegant work*** of FSCalendar users.　😎 <br/>
 
 </div>
 
-===
+---
 
 <div style="margin-top:25px;margin-bottom:30px;display:block">
 
 <img src="https://cloud.githubusercontent.com/assets/5186464/21747197/315559ae-d59a-11e6-9d19-c13b5da72aa8.png" style="display:inherit;" width="260"/>
+
+</div>
+
+---
+
+<div style="margin-top:25px;margin-bottom:30px;display:block">
+
+<img src="https://cloud.githubusercontent.com/assets/5186464/24156919/f1ad94e2-0e92-11e7-8010-8f0f0f767607.png" style="display:inherit;" width="260"/>
 
 </div>
 
